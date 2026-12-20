@@ -1,7 +1,7 @@
 {
-  "botToken": "PASTE_TOKEN_BOTFATHER_DI_SINI",
+  "botToken": "9274347073:AAHsTCGxJQOSpPnyAqgswfD1m2KIpPSvMkA",
   "adminIds": [
-    123456789
+    6708512466
   ],
   "timezone": "Asia/Jakarta",
   "dbPath": "data/bot.sqlite",
@@ -18,7 +18,7 @@
     "appVersion": "8.4.0",
     "lang": "en_US",
     "clientDeviceId": "",
-    "hmacSecretKey": "",
+    "hmacSecretKey": "31426764382a642f3a6665497235466f3d236d5d785b722b4c657457442a495b494524324866782a2364292478587a78662d7a7b7578593f71703e2b7e365762",
     "timeoutMs": 25000,
     "credentialCooldownMs": 600000,
     "maxCredentialAttempts": 3,
