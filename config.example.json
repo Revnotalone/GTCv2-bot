@@ -1,0 +1,30 @@
+{
+  "botToken": "PASTE_TOKEN_BOTFATHER_DI_SINI",
+  "adminIds": [
+    123456789
+  ],
+  "timezone": "Asia/Jakarta",
+  "dbPath": "data/bot.sqlite",
+  "cacheTtlMs": 600000,
+  "pruneDays": 30,
+  "limits": {
+    "minIntervalMs": 3000,
+    "maxConcurrentLookups": 4
+  },
+  "getcontact": {
+    "baseUrl": "https://pbssrv-centralevents.com",
+    "countryCode": "id",
+    "androidOs": "android 9",
+    "appVersion": "8.4.0",
+    "lang": "en_US",
+    "clientDeviceId": "",
+    "hmacSecretKey": "",
+    "timeoutMs": 25000,
+    "credentialCooldownMs": 600000,
+    "maxCredentialAttempts": 3,
+    "flow": {
+      "tagsSearchFirst": true,
+      "reuseSearchTags": true
+    }
+  }
+}

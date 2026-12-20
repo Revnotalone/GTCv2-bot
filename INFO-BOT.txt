@@ -1,0 +1,117 @@
+📱 GETCONTACT BOT
+Cek reputasi nomor sebelum Anda angkat telepon.
+
+Bot Telegram untuk melihat tag dan profil sebuah nomor lewat
+layanan GetContact. Cukup kirim nomornya, hasilnya langsung
+tampil rapi di chat.
+
+🤖 Bot: @Gtcrevbot
+
+━━━━━━━━━━━━━━━━━━━━
+
+✨ FITUR
+
+🔎 Cari Tag
+Lihat daftar tag yang diberikan pengguna lain untuk sebuah
+nomor — misalnya "penipu", "sales", "kurir", atau "jasa".
+Bot otomatis membuka data nomor lalu mengambil daftar tag.
+Tidak perlu langkah tambahan.
+
+👤 Lihat Profil
+Ringkasan profil nomor: nama tampilan, negara, jumlah tag,
+email (bila tersedia), badge, kategori spam, tipe akun, dan
+foto profil.
+
+📊 Kuota Saya
+Pantau sisa kuota harian dan masa aktif langganan kapan saja.
+
+⚡ Cepat & Hemat
+Hasil untuk nomor yang sama dalam 10 menit diambil dari cache.
+Instan, dan tidak memotong kuota Anda.
+
+🛡 Stabil
+Bot bergilir memakai koneksi yang tersedia, otomatis pindah
+bila ada gangguan, dan membatasi laju permintaan agar layanan
+tetap awet dipakai bersama.
+
+━━━━━━━━━━━━━━━━━━━━
+
+📲 CARA PAKAI
+
+1. Buka @Gtcrevbot lalu tekan Start
+2. Pilih menu 🔎 Cari Tag atau 👤 Lihat Profil
+3. Kirim nomor dengan kode negara
+   Contoh: +628123456789
+4. Tunggu beberapa detik — hasil muncul di chat
+
+Nomor boleh ditulis dengan spasi, strip, titik, atau kurung.
+Bot hanya melayani chat pribadi.
+
+━━━━━━━━━━━━━━━━━━━━
+
+⌨️ PERINTAH
+
+/start atau /menu — buka menu utama
+/kuota — lihat sisa kuota hari ini
+/id — tampilkan ID Telegram Anda
+/cancel — batalkan input
+/admin — panel admin (khusus admin)
+
+━━━━━━━━━━━━━━━━━━━━
+
+💳 AKSES
+
+Bot berjalan dengan sistem langganan:
+• Masa aktif (jumlah hari)
+• Kuota pencarian per hari
+
+Untuk aktivasi atau perpanjangan, hubungi admin:
+👉 @USERNAME_ADMIN
+
+Daftar paket:
+• Paket 1 — ... hari, ... pencarian/hari — Rp...
+• Paket 2 — ... hari, ... pencarian/hari — Rp...
+
+━━━━━━━━━━━━━━━━━━━━
+
+ℹ️ CATATAN
+
+• Data mengikuti ketersediaan layanan GetContact. Bila sebuah
+  nomor tidak memiliki tag, bot akan mengatakannya terus
+  terang — bot tidak membuat data sendiri.
+• Foto profil dikirim sebagai foto Telegram bila tersedia.
+• Bila muncul pesan CAPTCHA, hubungi admin. Koneksi layanan
+  perlu diverifikasi lewat aplikasi resmi lebih dulu.
+
+━━━━━━━━━━━━━━━━━━━━
+
+🔐 GUNAKAN DENGAN BIJAK
+
+Bot ini untuk kewaspadaan — memastikan nomor tak dikenal bukan
+penipu, sales, atau spam — bukan untuk menyebarkan data
+pribadi orang lain.
+
+Dilarang memakai bot untuk doxing, meneror, atau menyebarkan
+informasi pribadi tanpa izin. Patuhi UU Pelindungan Data
+Pribadi dan ketentuan layanan yang berlaku.
+
+━━━━━━━━━━━━━━━━━━━━
+
+📌 Simpan pesan ini. Kirim nomor yang mencurigakan ke
+@Gtcrevbot sebelum Anda bertindak.
+
+
+────────────────────────────────
+VERSI PENDEK (untuk caption / story)
+
+📱 Cek nomor tak dikenal dalam hitungan detik
+👉 @Gtcrevbot
+
+🔎 Cari Tag — daftar label nomor (penipu, sales, kurir, dll)
+👤 Lihat Profil — nama, negara, kategori spam, foto
+⚡ Cache 10 menit: hasil instan, kuota tidak terpotong
+💳 Akses langganan — hubungi admin: @USERNAME_ADMIN
+
+Kirim nomor format +628123456789, hasilnya langsung tampil.
+
+Gunakan untuk kewaspadaan. Hormati privasi orang lain. 🔐
